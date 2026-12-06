@@ -17,6 +17,7 @@ import { stopScroll, startScroll, scrollToTop } from './scroll/lenis';
 import { initTopbar } from './ui/topbar';
 import { initHero } from './ui/hero';
 import { initTour } from './scroll/timeline';
+import { initSceneNav } from './ui/sceneNav';
 import { STOPS_BY_ID } from './config/cameraStops';
 
 const canvas = document.getElementById('scene');
@@ -309,6 +310,9 @@ function boot() {
     // Never let a tour-init failure block the hero / dismiss the loader.
     console.error('[tour] init failed:', err);
   }
+
+  // Bottom navigation dock + step-locked scroll/swipe navigation.
+  initSceneNav({ onHome: resetToHero });
 
   document.getElementById('loading')?.classList.add('is-done');
   hero.playIn();

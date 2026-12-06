@@ -87,7 +87,18 @@ export function createShelfScene(container: HTMLElement, scene: THREE.Scene): Sc
     highlightRow(idx);
   }
 
-  listItems.forEach((b) => b.addEventListener('click', () => setActive(Number(b.dataset.i))));
+  const activate = (i: number) => setActive(i);
+
+  // Robust activation for mouse, touch and pen — no hover state required on
+  // tablet. `pointerup` fires immediately on tap; `mouseenter` gives hover.
+  listItems.forEach((b, i) => {
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      activate(i);
+    });
+    b.addEventListener('pointerup', () => activate(i));
+    b.addEventListener('mouseenter', () => activate(i));
+  });
 
   el.querySelectorAll<HTMLButtonElement>('.shelf-card__cta').forEach((btn) => {
     btn.addEventListener('click', (e) => {

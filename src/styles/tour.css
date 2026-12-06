@@ -525,3 +525,82 @@ html.tour-active::-webkit-scrollbar {
     transition: none !important;
   }
 }
+
+/* ---------- Bottom scene navigation dock (touch/tablet/mouse friendly) ---------- */
+.scene-nav {
+  position: fixed;
+  left: 50%;
+  bottom: clamp(14px, 2.2vh, 24px);
+  transform: translateX(-50%);
+  z-index: 34;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: #FBF7F0;
+  border: 2.5px solid var(--ink-900);
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 var(--ink-900);
+  color: var(--ink-900);
+  font-family: var(--font-mono);
+  pointer-events: auto;
+  transition: opacity 0.22s var(--ease-signature), transform 0.22s var(--ease-signature);
+}
+.scene-nav.is-hidden,
+.scene-nav.is-modal {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, 14px);
+  transition: opacity 0.22s var(--ease-signature), transform 0.22s var(--ease-signature),
+    visibility 0s linear 0.22s;
+}
+.scene-nav__pills {
+  display: flex;
+  gap: 6px;
+}
+.scene-nav__step,
+.scene-nav__pill {
+  appearance: none;
+  border: 2px solid var(--ink-900);
+  background: #FBF7F0;
+  color: var(--ink-900);
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: transform 0.12s var(--ease-signature), background 0.12s, box-shadow 0.12s;
+}
+.scene-nav__step:hover,
+.scene-nav__pill:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 2px 2px 0 var(--ink-900);
+  background: var(--cream-100);
+}
+.scene-nav__pill.is-active {
+  background: var(--orange-500);
+  color: var(--cream-50);
+}
+@media (max-width: 760px) {
+  .scene-nav {
+    gap: 6px;
+    padding: 6px 8px;
+    max-width: calc(100vw - 16px);
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .scene-nav__pills {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .scene-nav__step,
+  .scene-nav__pill {
+    padding: 6px 9px;
+    font-size: 11px;
+  }
+}
