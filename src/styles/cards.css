@@ -71,6 +71,17 @@
   transform: translateX(5px);
 }
 
+/* Keep the category buttons above the WebGL canvas/overlays and always
+   clickable/tappable (override any pointer-events:none on HUD wrappers). */
+.shelf-list {
+  z-index: 30;
+}
+.shelf-list__item {
+  position: relative;
+  z-index: 30;
+  pointer-events: auto;
+}
+
 .shelf-cards {
   position: absolute;
   right: clamp(24px, 4vw, 56px);

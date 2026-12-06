@@ -5,6 +5,7 @@ import { setOutlineHover } from '../environment/toon.js';
 import { projectToScreen } from '../three/focusProjector';
 import projects from '../data/projects.json';
 import { openProjectList } from './projectModal.js';
+import { emit } from '../core/events.js';
 
 // Fraction of the shelf scene used to reveal the 6 rows; the final tail is the
 // transition toward Experience (matches cameraRig SHELF_HOLD / timeline SHELF_TAIL).
@@ -88,15 +89,28 @@ export function createShelfScene(container: HTMLElement, scene: THREE.Scene): Sc
   }
 
   const activate = (i: number) => setActive(i);
+  const lastTierAt = new Array<number>(6).fill(0);
 
-  // Robust activation for mouse, touch and pen — no hover state required on
-  // tablet. `pointerup` fires immediately on tap; `mouseenter` gives hover.
+  // Selecting a category highlights it AND pans the camera to that shelf tier
+  // (sceneNav listens for 'shelf:tier' and drives the scroll target).
+  function selectTier(i: number) {
+    activate(i);
+    const now = performance.now();
+    if (now - lastTierAt[i] < 350) return; // de-dupe pointerup + click on touch
+    lastTierAt[i] = now;
+    emit('shelf:tier', { index: i });
+  }
+
   listItems.forEach((b, i) => {
     b.addEventListener('click', (e) => {
       e.preventDefault();
-      activate(i);
+      selectTier(i);
     });
-    b.addEventListener('pointerup', () => activate(i));
+    // Touch/pen taps: pointerup fires before the (possibly delayed) click.
+    b.addEventListener('pointerup', (e) => {
+      if (e.pointerType && e.pointerType !== 'mouse') selectTier(i);
+    });
+    // Hover just previews the tier (card + 3D highlight) without moving camera.
     b.addEventListener('mouseenter', () => activate(i));
   });
 

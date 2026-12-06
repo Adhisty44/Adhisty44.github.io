@@ -1,17 +1,37 @@
 import { store, type Scene } from '../state/store';
 import { state } from '../core/state.js';
-import { emit } from '../core/events.js';
+import { on } from '../core/events.js';
 
 /**
- * Bottom navigation dock + step-locked scroll/swipe.
+ * Bottom navigation dock for the guided tour.
  *
- * - Prev / Next step exactly ONE camera stop per gesture (camera-transition lock).
- * - Pills jump straight to Home / Profil / Karya / Galeri / Sertifikat / Kontak.
- * - One wheel flick or vertical touch swipe advances a single stop (over the whole
- *   viewport, unless a modal is open) so the camera never overshoots.
+ * This module does NOT intercept wheel/touch. Native (Lenis) scroll drives the
+ * camera exactly as in the original build. The Prev/Next buttons, section pills
+ * and shelf category buttons only ever perform a smooth NATIVE scroll
+ * (`window.scrollTo({ behavior: 'smooth' })`) to a section's position — they
+ * never fight or override native scroll events.
  */
 
-const ORDER: Scene[] = ['hero', 'character', 'shelf', 'experience', 'certs', 'laptop'];
+const TOTAL_VH = 700;
+const SHELF_START = 120 / TOTAL_VH;
+const SHELF_END = 300 / TOTAL_VH;
+const SHELF_TAIL = 0.88; // mirrors cameraRig SHELF_HOLD / timeline SHELF_TAIL
+const TIERS = 6;
+
+interface Section {
+  scene: Scene;
+  progress: number;
+}
+
+// A section = the scroll position where that scene's camera stop begins.
+const SECTIONS: Section[] = [
+  { scene: 'character', progress: 0 },
+  { scene: 'shelf', progress: SHELF_START },
+  { scene: 'experience', progress: 300 / TOTAL_VH },
+  { scene: 'certs', progress: 440 / TOTAL_VH },
+  { scene: 'laptop', progress: 560 / TOTAL_VH },
+];
+
 const PILLS: { scene: Scene; label: string }[] = [
   { scene: 'hero', label: 'Home' },
   { scene: 'character', label: 'Profil' },
@@ -21,16 +41,26 @@ const PILLS: { scene: Scene; label: string }[] = [
   { scene: 'laptop', label: 'Kontak' },
 ];
 
-const WHEEL_THRESHOLD = 40; // accumulated wheel px before one step
-const SWIPE_THRESHOLD = 40; // vertical touch px before one step
-const MIN_STEP_GAP = 320; // ms, swallow post-arrival momentum
+function progressToPx(progress: number): number {
+  const totalVH = window.innerWidth < 640 ? 500 : TOTAL_VH;
+  return progress * window.innerHeight * (totalVH / 100);
+}
+
+// Native smooth scroll to a tour progress (Lenis syncs to the native scroll).
+function smoothScrollToProgress(progress: number): void {
+  const top = Math.max(0, progressToPx(progress));
+  window.scrollTo({ top, behavior: 'smooth' });
+}
+
+// Shelf tier (0..5) centre -> progress within the shelf's scroll window so the
+// camera pans to that row.
+function shelfTierProgress(tier: number): number {
+  const t = Math.max(0, Math.min(TIERS - 1, tier));
+  const local = ((t + 0.5) / TIERS) * SHELF_TAIL;
+  return SHELF_START + local * (SHELF_END - SHELF_START);
+}
 
 export function initSceneNav({ onHome }: { onHome: () => void }): HTMLElement {
-  let pending: Scene | null = null;
-  let pendingTimer: number | null = null;
-  let lastStepAt = 0;
-  let wheelAccum = 0;
-
   const nav = document.createElement('nav');
   nav.className = 'scene-nav is-hidden';
   nav.setAttribute('aria-label', 'Navigasi scene');
@@ -47,49 +77,36 @@ export function initSceneNav({ onHome }: { onHome: () => void }): HTMLElement {
   document.body.appendChild(nav);
 
   const pills = [...nav.querySelectorAll<HTMLButtonElement>('.scene-nav__pill')];
+  const isTour = () => store.get().mode === 'SCROLL_TOUR';
 
-  function clearPending() {
-    pending = null;
-    if (pendingTimer) {
-      clearTimeout(pendingTimer);
-      pendingTimer = null;
-    }
-  }
-
-  function syncActive() {
+  function currentSectionIndex(): number {
     const sc = store.get().activeScene;
-    pills.forEach((p) => p.classList.toggle('is-active', p.dataset.scene === sc));
+    const i = SECTIONS.findIndex((s) => s.scene === sc);
+    return i < 0 ? 0 : i;
   }
 
-  function goTo(scene: Scene) {
+  function step(dir: number): void {
+    if (state.modalOpen || !isTour()) return;
+    const i = currentSectionIndex();
+    const j = Math.max(0, Math.min(SECTIONS.length - 1, i + dir));
+    if (j === i) return;
+    smoothScrollToProgress(SECTIONS[j].progress);
+  }
+
+  function jumpScene(scene: Scene): void {
+    if (state.modalOpen) return;
     if (scene === 'hero') {
       onHome();
       return;
     }
-    emit('scene:jump', { scene });
+    if (!isTour()) return;
+    const sec = SECTIONS.find((s) => s.scene === scene);
+    if (sec) smoothScrollToProgress(sec.progress);
   }
 
-  // Advance exactly one stop (with a camera-transition lock so a single flick or
-  // swipe can never skip multiple stops).
-  function step(dir: number) {
-    if (state.modalOpen) return;
-    if (store.get().mode !== 'SCROLL_TOUR') return;
-    if (pending) return;
-    const now = performance.now();
-    if (now - lastStepAt < MIN_STEP_GAP) return;
-
-    const i = ORDER.indexOf(store.get().activeScene);
-    const from = i < 0 ? 0 : i;
-    const to = Math.max(0, Math.min(ORDER.length - 1, from + dir));
-    if (to === from) return;
-
-    const target = ORDER[to];
-    lastStepAt = now;
-    pending = target;
-    if (pendingTimer) clearTimeout(pendingTimer);
-    // Fallback unlock in case the arrival event is missed.
-    pendingTimer = window.setTimeout(clearPending, 1700);
-    goTo(target);
+  function jumpShelfTier(tier: number): void {
+    if (!isTour()) return;
+    smoothScrollToProgress(shelfTierProgress(tier));
   }
 
   // ---- Dock buttons ----
@@ -97,22 +114,21 @@ export function initSceneNav({ onHome }: { onHome: () => void }): HTMLElement {
     btn.addEventListener('click', () => step(Number(btn.dataset.step)));
   });
   pills.forEach((p) => {
-    p.addEventListener('click', () => {
-      clearPending();
-      lastStepAt = performance.now();
-      goTo(p.dataset.scene as Scene);
-    });
+    p.addEventListener('click', () => jumpScene(p.dataset.scene as Scene));
   });
 
-  // ---- Store sync: active highlight, visibility, unlock on arrival ----
+  // ---- Sync active highlight + visibility from the store ----
+  function syncActive(): void {
+    const sc = store.get().activeScene;
+    pills.forEach((p) => p.classList.toggle('is-active', p.dataset.scene === sc));
+  }
   store.subscribe((next) => {
     syncActive();
     nav.classList.toggle('is-hidden', next.mode !== 'SCROLL_TOUR');
-    if (pending && next.activeScene === pending) clearPending();
   });
   syncActive();
 
-  // Hide whenever a full-screen detail modal is open (#modal-root has children).
+  // Hide whenever a full-screen detail modal is open.
   const modalRoot = document.getElementById('modal-root');
   if (modalRoot) {
     const obs = new MutationObserver(() => {
@@ -121,59 +137,10 @@ export function initSceneNav({ onHome }: { onHome: () => void }): HTMLElement {
     obs.observe(modalRoot, { childList: true });
   }
 
-  // ---- Step-locked wheel (one stop per flick) ----
-  function inUi(target: EventTarget | null): boolean {
-    return (
-      target instanceof Element &&
-      !!target.closest('.scene-panel, #panel-root, #modal-root, .scene-nav')
-    );
-  }
-
-  function onWheel(ev: WheelEvent): void {
-    if (state.modalOpen || store.get().mode !== 'SCROLL_TOUR') return;
-    // Interacting inside a panel/dock → let it scroll/read normally.
-    if (inUi(ev.target)) return;
-    // On the scene backdrop → take over so Lenis/native can't overshoot.
-    ev.preventDefault();
-    ev.stopImmediatePropagation();
-    if (pending) return;
-    wheelAccum += ev.deltaY;
-    if (Math.abs(wheelAccum) < WHEEL_THRESHOLD) return;
-    const dir = wheelAccum > 0 ? 1 : -1;
-    wheelAccum = 0;
-    step(dir);
-  }
-
-  // ---- Step-locked vertical touch swipe ----
-  let touchStartY: number | null = null;
-  function onTouchStart(ev: TouchEvent): void {
-    if (state.modalOpen || store.get().mode !== 'SCROLL_TOUR' || inUi(ev.target)) {
-      touchStartY = null;
-      return;
-    }
-    touchStartY = ev.touches[0]?.clientY ?? null;
-  }
-  function onTouchMove(ev: TouchEvent): void {
-    if (touchStartY == null) return;
-    if (state.modalOpen || store.get().mode !== 'SCROLL_TOUR') return;
-    ev.preventDefault();
-    ev.stopImmediatePropagation();
-  }
-  function onTouchEnd(ev: TouchEvent): void {
-    const start = touchStartY;
-    touchStartY = null;
-    if (start == null) return;
-    if (state.modalOpen || store.get().mode !== 'SCROLL_TOUR') return;
-    const endY = ev.changedTouches[0]?.clientY ?? start;
-    const dy = endY - start;
-    if (Math.abs(dy) < SWIPE_THRESHOLD) return;
-    step(dy < 0 ? 1 : -1);
-  }
-
-  window.addEventListener('wheel', onWheel, { passive: false, capture: true });
-  window.addEventListener('touchstart', onTouchStart, { passive: true, capture: true });
-  window.addEventListener('touchmove', onTouchMove, { passive: false, capture: true });
-  window.addEventListener('touchend', onTouchEnd, { passive: true, capture: true });
+  // Shelf category buttons → smooth native scroll to that shelf tier.
+  on('shelf:tier', (p: { index?: number } = {}) => {
+    if (typeof p.index === 'number') jumpShelfTier(p.index);
+  });
 
   return nav;
 }
