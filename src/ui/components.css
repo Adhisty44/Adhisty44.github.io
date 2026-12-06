@@ -222,12 +222,12 @@ body::after {
 
 /* === characterPanel === */
 .cz-sheet {
-  padding: 18px;
-  max-height: 100%;
+  padding: clamp(14px, 2vh, 18px);
+  max-height: min(calc(100vh - 3rem), 100%);
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: clamp(8px, 1.6vh, 14px);
 }
 
 .cz-sheet__head {
@@ -390,6 +390,20 @@ body::after {
 .cz-quest p {
   margin: 2px 0 0;
   opacity: 0.8;
+}
+
+/* Height-aware Character Sheet (focus panel) on short viewports. */
+@media (max-height: 760px) {
+  .cz-sheet { padding: 12px; gap: 8px; }
+  .cz-portrait { gap: 10px; }
+  .cz-avatar { width: 72px; height: 72px; }
+  .cz-portrait__info h2 { font-size: 18px; margin-bottom: 2px; }
+  .cz-dialog { padding: 8px 10px; font-size: 12px; line-height: 1.4; }
+  .cz-meta { margin: 6px 0; gap: 2px; }
+  .cz-flags { gap: 4px; }
+  .cz-flags .cz-chip { padding: 2px 8px; font-size: 11px; }
+  .cz-menu { gap: 4px; }
+  .cz-menu__item { padding: 5px 8px; }
 }
 
 /* === projectModal === */

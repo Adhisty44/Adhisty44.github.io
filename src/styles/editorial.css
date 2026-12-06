@@ -101,10 +101,10 @@
 .hero__inner {
   width: min(640px, 46vw);
   margin-left: clamp(20px, 6vw, 92px);
-  padding-top: 36px;
+  padding-top: clamp(10px, 3vh, 36px);
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: clamp(8px, 1.8vh, 18px);
   pointer-events: none;
 }
 
@@ -121,9 +121,11 @@
   margin: 0;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: var(--fs-hero);
-  line-height: 0.98;
+  /* Both width- and height-aware so short laptop viewports (~600-750px) fit. */
+  font-size: clamp(1.9rem, min(3.4vw, 5.8vh), 3.2rem);
+  line-height: 1.06;
   letter-spacing: -0.02em;
+  max-width: 480px;
   color: var(--ink-900);
 }
 
@@ -140,10 +142,11 @@
 
 .hero__subtitle {
   margin: 0;
+  margin-top: clamp(0.6rem, 1.4vh, 1rem);
   max-width: 42ch;
   font-family: var(--font-body);
-  font-size: var(--fs-body);
-  line-height: 1.55;
+  font-size: clamp(0.85rem, min(1.05vw, 1.85vh), 1rem);
+  line-height: 1.45;
   color: var(--ink-700);
 }
 
@@ -154,8 +157,8 @@
 .hero__cta {
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin-top: 6px;
+  gap: clamp(10px, 1.6vh, 16px);
+  margin-top: clamp(0.9rem, 2vh, 1.5rem);
   flex-wrap: wrap;
 }
 
@@ -177,7 +180,7 @@
 }
 
 .hero__hint {
-  margin: 8px 0 0;
+  margin: clamp(4px, 1vh, 8px) 0 0;
   font-family: var(--font-mono);
   font-size: 12px;
   color: var(--ink-500);

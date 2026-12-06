@@ -397,7 +397,58 @@ html.tour-active::-webkit-scrollbar {
   .scene-panel--character .scene-card {
     width: min(440px, 42vw);
     padding: 26px;
-    max-height: 84vh;
+    /* Height-aware: never exceed the viewport on short laptops. */
+    max-height: min(calc(100vh - 3rem), 100%);
+  }
+}
+
+/* Compact vertical rhythm on short viewports (~600-750px) so all Profil
+   [FLAG] pills stay fully visible with no scrolling or bottom clipping. */
+@media (max-height: 760px) {
+  .scene-panel--character .scene-card {
+    padding: 14px 16px;
+    max-height: min(calc(100vh - 3rem), 100%);
+  }
+  .scene-panel--character .scene-card__head {
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+  }
+  .scene-panel--character .scene-portrait {
+    margin-bottom: 8px;
+    gap: 10px;
+  }
+  .scene-panel--character .scene-portrait__avatar {
+    width: 96px;
+    height: 96px;
+  }
+  .scene-panel--character .scene-portrait__info h2 {
+    font-size: 19px;
+    margin-bottom: 2px;
+  }
+  .scene-panel--character .scene-role {
+    margin-bottom: 6px;
+    font-size: 13px;
+  }
+  .scene-panel--character .scene-tabs {
+    margin-bottom: 8px;
+  }
+  .scene-panel--character .scene-tabs button {
+    padding: 6px 12px;
+  }
+  .scene-panel--character .scene-card__body .cz-dialog {
+    padding: 8px 10px;
+    line-height: 1.4;
+  }
+  .scene-panel--character .scene-card__body .cz-meta {
+    margin: 6px 0;
+    gap: 2px;
+  }
+  .scene-panel--character .scene-card__body .cz-flags {
+    gap: 4px;
+  }
+  .scene-panel--character .scene-card__body .cz-flags .cz-chip {
+    font-size: 12px;
+    padding: 2px 8px;
   }
 }
 
