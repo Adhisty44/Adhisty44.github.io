@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "g1",
+      "title": "COMING SOON",
+      "category": "competition",
+      "date": "2024-11",
+      "image": "./assets/gallery/g1.jpg",
+      "caption": "-",
+      "story": "-"
+    },
+    {
+      "id": "g2",
+      "title": "COMING SOON",
+      "category": "internship",
+      "date": "2024-07",
+      "image": "./assets/gallery/g2.jpg",
+      "caption": "-",
+      "story": "-"
+    },
+    {
+      "id": "g3",
+      "title": "COMING SOON ",
+      "category": "research",
+      "date": "2024-02",
+      "image": "./assets/gallery/g3.jpg",
+      "caption": "-.",
+      "story": "-"
+    },
+    {
+      "id": "g4",
+      "title": "COMING SOON",
+      "category": "competition",
+      "date": "2023-10",
+      "image": "./assets/gallery/g4.jpg",
+      "caption": "-",
+      "story": "-"
+    },
+    {
+      "id": "g5",
+      "title": "COMING SOON",
+      "category": "research",
+      "date": "2023-05",
+      "image": "./assets/gallery/g5.jpg",
+      "caption": "-",
+      "story": "-"
+    }
+  ]
+}

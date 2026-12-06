@@ -1,0 +1,78 @@
+{
+  "name": "Adhistya Wildan",
+  "nickname": "Adhis",
+  "role": "AI & ML Engineer",
+  "location": "Surabaya, Indonesia",
+  "institution": "S1 Kecerdasan Artifisial, FMIPA UNESA Surabaya",
+  "avatar": "/assets/avatar.jpg",
+  "level": 24,
+  "xp": {
+    "current": 740,
+    "max": 1000
+  },
+  "bio": "Building end-to-end artificial intelligence systems from first principles—spanning predictive modeling, computer vision, NLP, and quantitative algorithms. Focused on efficient model architectures, local inference optimization, and scalable MLOps pipelines.",
+  "highlights": [
+    "First-Principles ML & Algorithms",
+    "MLOps & Production Pipelines",
+    "Linux & Local AI Infrastructure"
+  ],
+  "stats": [
+    {
+      "key": "ml",
+      "label": "Machine Learning",
+      "value": 40,
+      "color": "brick",
+      "desc": "Pemodelan tabular, ensemble, dan optimasi metrik."
+    },
+    {
+      "key": "cv",
+      "label": "Computer Vision",
+      "value": 40,
+      "color": "denim",
+      "desc": "Deteksi objek, segmentasi, dan pipeline kamera real-time."
+    },
+    {
+      "key": "nlp",
+      "label": "Natural Language Processing",
+      "value": 40,
+      "color": "sage",
+      "desc": "Ekstraksi informasi, RAG, dan fine-tuning model bahasa."
+    },
+    {
+      "key": "dl",
+      "label": "Deep Learning",
+      "value": 40,
+      "color": "ochre",
+      "desc": "PyTorch, desain arsitektur neural, dan kuantisasi model."
+    },
+    {
+      "key": "sys",
+      "label": "Systems/Linux",
+      "value": 30,
+      "color": "purple",
+      "desc": "Container, otomasi shell, dan keamanan infrastruktur."
+    }
+  ],
+  "quests": [
+    {
+      "title": "Membuat sistem learning untuk belajar AI",
+      "desc": "Membuat sistem learning untuk belajar AI.",
+      "done": false
+    },
+    {
+      "title": "Auto upload project system for AI researcher",
+      "desc": "Membuat sistem untuk upload projek secara otomatis berbaga platfor seperti HuggingFace, Github, dan Kaggle.",
+      "done": false
+    },
+    {
+      "title": "Coming soon",
+      "desc": "Coming soon",
+      "done": false
+    },
+    {
+      "title": "Coming soon",
+      "desc": "Coming soon",
+      "done": false
+    }
+  ]
+}

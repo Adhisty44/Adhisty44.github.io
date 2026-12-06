@@ -1,0 +1,15 @@
+{
+  "title": "Peta Perjalanan",
+  "image": null,
+  "pins": [
+    {
+      "id": "p1",
+      "label": "Surabaya",
+      "type": "education",
+      "x": 74,
+      "y": 70,
+      "year": "2025 - Sekarang",
+      "desc": "Studi S1 Kecerdasan Artifisial, FMIPA — Universitas Negeri Surabaya (UNESA)."
+    }
+  ]
+}

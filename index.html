@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adhistya Wildan — AI &amp; ML Engineer · Portfolio Room</title>
+  <meta
+    name="description"
+    content="Portofolio interaktif Adhistya Wildan — AI & ML Engineer, S1 Kecerdasan Artifisial FMIPA UNESA Surabaya. Jelajahi kamar isometrik 3D."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:wght@600;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <!-- Scroll tour: #tour provides scroll length, #stage is the pinned viewport stage -->
+  <div id="tour">
+    <div id="stage">
+      <div id="scene-ui"></div>
+    </div>
+  </div>
+
+  <!-- 3D blur focus mask -->
+  <div id="blur-mask" aria-hidden="true"></div>
+
+  <!-- Editorial layer (filled by modules) -->
+  <header id="site-topbar" class="topbar"></header>
+  <section id="hero" class="hero" aria-label="Perkenalan"></section>
+  <nav id="progress-rail" class="progress-rail is-hidden" aria-label="Navigasi scene"></nav>
+
+  <!-- Free-explore return control -->
+  <button id="free-return" class="free-return" type="button" hidden>← Kembali ke Tour</button>
+
+  <div id="hud"></div>
+  <div id="tooltip" class="cz-tooltip" hidden></div>
+  <aside id="panel-root"></aside>
+  <div id="modal-root"></div>
+  <div id="laptop-overlay" hidden></div>
+  <div id="loading" class="cz-loading">Menata kamar…</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,476 @@
+/* ============================================================
+   Scroll Tour — layout, blur mask, progress rail, scene cards
+   ============================================================ */
+
+/* Enable a window-level scroll only while the tour is active. */
+html.tour-active {
+  height: auto !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  scrollbar-width: none;
+}
+html.tour-active body {
+  height: auto !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+html.tour-active::-webkit-scrollbar {
+  display: none;
+}
+
+/* #tour provides the scroll length; #stage is a fixed viewport overlay. */
+#tour {
+  position: relative;
+  min-height: 700vh;
+  z-index: 18;
+  pointer-events: none;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  pointer-events: none;
+}
+#scene-ui {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* ---------- Pointer-events audit: wrappers transparent, content interactive ---------- */
+#hero,
+.hero,
+.hero__inner,
+#tour,
+#stage,
+#scene-ui,
+#blur-mask,
+.scene-panel,
+.shelf-cards,
+.shelf-leader,
+.progress-rail {
+  pointer-events: none;
+}
+.btn,
+.hero__skip,
+.topbar__btn,
+.topbar__brand,
+.scene-card,
+.shelf-list,
+.shelf-card.is-active,
+.contact-cta,
+.cert-item,
+.rail-dot,
+#free-return {
+  pointer-events: auto;
+}
+
+/* ---------- Blur focus mask ---------- */
+#blur-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  backdrop-filter: blur(var(--blur-px, 0px));
+  -webkit-backdrop-filter: blur(var(--blur-px, 0px));
+  -webkit-mask-image: radial-gradient(
+    ellipse var(--r-x, 40%) var(--r-y, 50%) at var(--fx, 50%) var(--fy, 50%),
+    transparent 55%,
+    #000 100%
+  );
+  mask-image: radial-gradient(
+    ellipse var(--r-x, 40%) var(--r-y, 50%) at var(--fx, 50%) var(--fy, 50%),
+    transparent 55%,
+    #000 100%
+  );
+  background: radial-gradient(
+    ellipse at var(--fx, 50%) var(--fy, 50%),
+    transparent 42%,
+    rgba(120, 46, 27, 0.16) 100%
+  );
+}
+
+/* ---------- Progress rail ---------- */
+.progress-rail {
+  position: fixed;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: opacity 0.3s var(--ease-signature);
+}
+.progress-rail.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+.rail-dot {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--ink-900);
+  background: var(--cream-50);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s var(--ease-signature), background 0.2s;
+}
+.rail-dot.is-active {
+  background: var(--orange-500);
+  transform: scale(1.6);
+}
+.rail-dot__label {
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translate(6px, -50%);
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  background: var(--cream-50);
+  border: var(--border);
+  border-radius: 6px;
+  padding: 3px 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s, transform 0.18s;
+  box-shadow: var(--shadow-pop);
+  color: var(--ink-900);
+}
+.rail-dot:hover .rail-dot__label,
+.rail-dot:focus-visible .rail-dot__label {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
+
+/* A panel that is fading out must not intercept clicks meant for 3D objects. */
+.scene-panel.scene-hidden,
+.scene-panel.scene-hidden * {
+  pointer-events: none !important;
+}
+
+/* ---------- Scene panel base ---------- */
+.scene-panel {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(10px);
+  visibility: hidden;
+  transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear 0.22s;
+}
+.scene-panel.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+  transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s;
+}
+.scene-panel.scene-hidden {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transition: none !important;
+}
+/* A panel that is not visible must never intercept clicks for the 3D scene. */
+.scene-panel:not(.is-visible) * {
+  pointer-events: none !important;
+}
+.scene-panel--right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 92px clamp(18px, 4vw, 60px) 40px;
+}
+.scene-panel--left {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 92px clamp(18px, 4vw, 60px) 40px;
+}
+
+.scene-card {
+  width: min(430px, 42vw);
+  max-height: 76vh;
+  overflow-y: auto;
+  background: var(--cream-50);
+  border: 3px solid var(--ink-900);
+  border-radius: 16px;
+  box-shadow: var(--shadow-pop-lg);
+  padding: 18px;
+  color: var(--ink-900);
+  pointer-events: auto;
+}
+.scene-card::-webkit-scrollbar {
+  width: 8px;
+}
+.scene-card::-webkit-scrollbar-thumb {
+  background: var(--orange-500);
+  border-radius: 999px;
+}
+
+.scene-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--ink-900);
+}
+
+.scene-portrait {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+.scene-portrait__avatar {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--orange-500);
+  color: var(--cream-50);
+  border: 2px solid #1E1510;
+  border-radius: 14px;
+  box-shadow: var(--shadow-pop);
+}
+.char-avatar-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+.scene-portrait__monogram {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 1;
+}
+.scene-portrait__info h2 {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #1E1510;
+}
+.scene-role {
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.55;
+  color: #1E1510;
+}
+.scene-xp {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.scene-xp__bar {
+  flex: 1;
+  height: 12px;
+  border: 2px solid var(--ink-900);
+  border-radius: 999px;
+  background: var(--cream-100);
+  overflow: hidden;
+}
+.scene-xp__bar i {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--amber-500);
+}
+
+.scene-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.scene-tabs button {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  padding: 8px 14px;
+  border: 2px solid var(--ink-900);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink-900);
+  cursor: pointer;
+}
+.scene-tabs button.is-active {
+  background: var(--orange-500);
+  color: var(--cream-50);
+}
+
+.scene-card__body {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.55;
+  color: #1E1510;
+}
+.scene-card__body .cz-dialog {
+  border: 2px solid var(--ink-900);
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: var(--cream-100);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.scene-card__body .cz-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 10px 0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.scene-card__body .cz-flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.scene-card__body .cz-stat {
+  margin-bottom: 10px;
+}
+.scene-card__body .cz-stat__head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+.scene-card__body .cz-bar {
+  height: 10px;
+  border: 2px solid var(--ink-900);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--cream-100);
+}
+.scene-card__body .cz-bar__fill {
+  display: block;
+  height: 100%;
+  width: 0;
+  transition: width 0.6s var(--ease-signature);
+}
+.scene-card__body .cz-quest {
+  display: flex;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px dashed rgba(43, 24, 16, 0.3);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+/* Character Sheet readability — larger body type, badges & descriptions. */
+.scene-card__body .cz-flags .cz-chip {
+  font-size: 14px;
+  line-height: 1.55;
+}
+.scene-card__body .cz-stat__desc {
+  font-size: 13px;
+  line-height: 1.55;
+}
+.scene-card__body .cz-quest strong {
+  font-size: 14px;
+}
+.scene-card__body .cz-quest p {
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+/* Character Sheet only — wider card + generous inner padding (desktop). */
+@media (min-width: 1024px) {
+  .scene-panel--character .scene-card {
+    width: min(440px, 42vw);
+    padding: 26px;
+    max-height: 84vh;
+  }
+}
+
+/* Keep the enlarged ink readable in dark theme (card bg becomes dark). */
+[data-theme="dark"] .scene-portrait__info h2,
+[data-theme="dark"] .scene-role,
+[data-theme="dark"] .scene-card__body {
+  color: var(--ink-900);
+}
+
+/* ---------- Free-explore return button ---------- */
+#free-return.free-return {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 45;
+  background: var(--orange-500);
+  color: var(--cream-50);
+  border: var(--border-thick);
+  border-radius: 10px;
+  box-shadow: var(--shadow-pop);
+  padding: 10px 16px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.14s var(--ease-signature), box-shadow 0.14s var(--ease-signature);
+}
+#free-return.free-return:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-pop-lg);
+}
+
+/* ---------- Responsive: stacked / bottom-sheet ---------- */
+@media (max-width: 1023px) {
+  .scene-panel--right,
+  .scene-panel--left {
+    align-items: flex-end;
+    justify-content: center;
+    padding: 80px 16px 22px;
+  }
+  .scene-card {
+    width: min(560px, 92vw);
+    max-height: 60vh;
+  }
+}
+@media (max-width: 639px) {
+  .scene-panel--right,
+  .scene-panel--left {
+    padding: 70px 10px 0;
+  }
+  .scene-card {
+    width: 100%;
+    max-height: 58vh;
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -6px 0 var(--ink-900);
+  }
+  .contact-cta {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    border-radius: 16px 16px 0 0;
+  }
+  .contact-cta__actions {
+    width: 100%;
+  }
+  .shelf-cards {
+    width: calc(100% - 20px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rail-dot,
+  #free-return.free-return {
+    transition: none !important;
+  }
+}

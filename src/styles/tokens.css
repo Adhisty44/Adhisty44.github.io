@@ -1,0 +1,64 @@
+/* ============================================================
+   Adhistya's Room — Design Tokens (WEB.md §10)
+   Warm cream / ink / orange neo-brutalist system + fluid type.
+   ============================================================ */
+:root {
+  /* Netral hangat */
+  --cream-50: #FBF4EA;
+  --cream-100: #F5E6D3;
+  --cream-200: #E8CFB0;
+
+  /* Tinta */
+  --ink-900: #2B1810;
+  --ink-700: #5A3A28;
+  --ink-500: #8A6650;
+
+  /* Aksen */
+  --orange-500: #E07B39;
+  --orange-600: #C9622A;
+  --rust-600: #A62E1B;
+  --amber-500: #E8A33D;
+  --olive-600: #7A7A3A;
+  --teal-700: #2F6B50;
+  --navy-800: #2F4A4A;
+
+  /* UI */
+  --border: 2.5px solid var(--ink-900);
+  --border-thick: 3px solid var(--ink-900);
+  --shadow-pop: 4px 4px 0 var(--ink-900);
+  --shadow-pop-lg: 6px 6px 0 var(--ink-900);
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+
+  /* Tipografi (fluid) */
+  --fs-hero: clamp(2.6rem, 6.2vw, 5.8rem);
+  --fs-h2: clamp(1.8rem, 3.2vw, 3rem);
+  --fs-body: clamp(0.95rem, 1.05vw, 1.1rem);
+  --fs-label: 0.75rem;
+
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, 'Cascadia Code', monospace;
+
+  /* Satu ease signature untuk seluruh situs */
+  --ease-signature: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  --cream-50: #1E1410;
+  --cream-100: #2A1C15;
+  --cream-200: #3A281D;
+  --ink-900: #FBF4EA;
+  --ink-700: #E8CFB0;
+  --ink-500: #B89677;
+  --shadow-pop: 4px 4px 0 #000;
+  --shadow-pop-lg: 6px 6px 0 #000;
+}
+
+/* Legacy HUD top controls are replaced by the new editorial Topbar. */
+.cz-hud-tl,
+.cz-switch,
+.cz-hint {
+  display: none !important;
+}

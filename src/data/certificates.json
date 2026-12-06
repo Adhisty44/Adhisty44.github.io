@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "c1",
+      "title": "AWS Certified AI Practitioner",
+      "issuer": "AMAZON AWS",
+      "date": "24-10-2026",
+      "type": "certificate",
+      "image": "./assets/certs/AWS Certified AI Practitioner certificate.jpg",
+      "url": "#"
+    },
+    {
+      "id": "c2",
+      "title": "Coming Soon",
+      "issuer": "Coming Soon",
+      "date": "-",
+      "type": "-",
+      "image": "./assets/certs/c2.jpg",
+      "url": "#"
+    },
+    {
+      "id": "c3",
+      "title": "Coming Soon",
+      "issuer": "Coming Soon",
+      "date": "-",
+      "type": "-",
+      "image": "./assets/certs/c3.jpg",
+      "url": "#"
+    },
+    {
+      "id": "c4",
+      "title": "Coming Soon",
+      "issuer": "Coming Soon",
+      "date": "-",
+      "type": "-",
+      "image": "./assets/certs/c4.jpg",
+      "url": "#"
+    }
+  ]
+}

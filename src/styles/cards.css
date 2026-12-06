@@ -1,0 +1,496 @@
+/* ============================================================
+   Scene cards — Shelf (leader line), Experience timeline,
+   Certificates, Contact CTA
+   ============================================================ */
+
+/* ---------- Scene 2 — Shelf ---------- */
+.shelf-leader {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.shelf-leader__line {
+  stroke: var(--orange-500);
+  stroke-width: 2;
+  stroke-dasharray: 7 5;
+}
+.shelf-leader__dot {
+  fill: var(--orange-500);
+  stroke: var(--ink-900);
+  stroke-width: 2;
+}
+
+.shelf-list {
+  position: absolute;
+  left: clamp(14px, 3vw, 44px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 265px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: auto;
+}
+.shelf-list__item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  text-align: left;
+  white-space: nowrap;
+  font-family: var(--font-sans, var(--font-body));
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--cream-50);
+  border: 2px solid var(--ink-900);
+  border-radius: 8px;
+  padding: 12px 16px;
+  cursor: pointer;
+  box-shadow: var(--shadow-pop);
+  color: #1E1510;
+  transition: transform 0.18s var(--ease-signature), background 0.18s;
+}
+.shelf-list__item i {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--accent);
+  border: 1px solid var(--ink-900);
+  flex-shrink: 0;
+}
+.shelf-list__item.is-active {
+  background: var(--accent);
+  color: #fff;
+  transform: translateX(5px);
+}
+
+.shelf-cards {
+  position: absolute;
+  right: clamp(24px, 4vw, 56px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 352px;
+  max-width: calc(100vw - 48px);
+  pointer-events: none;
+}
+.shelf-card {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: var(--cream-50);
+  border: 3px solid var(--ink-900);
+  border-left: 10px solid var(--accent);
+  border-radius: 14px;
+  box-shadow: var(--shadow-pop-lg);
+  padding: 20px 22px;
+  color: #1E1510;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.shelf-card.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.shelf-card__kicker {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.shelf-card__desc {
+  margin: 0 0 10px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.55;
+  color: #1E1510;
+}
+.shelf-card__meta {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: #1E1510;
+}
+/* Once the shelf→experience transition tail starts, hide the shelf UI so the
+   pills / floating card / leader line never linger over the Experience wall. */
+.scene-panel--shelf.is-tail .shelf-cards,
+.scene-panel--shelf.is-tail .shelf-list,
+.scene-panel--shelf.is-tail .shelf-leader {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.shelf-card__cta {
+  margin-top: 12px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: var(--accent);
+  color: #fff;
+  border: 2px solid var(--ink-900);
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-pop);
+  transition: transform 0.14s var(--ease-signature), box-shadow 0.14s var(--ease-signature);
+}
+.shelf-card__cta:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: var(--shadow-pop-lg);
+}
+
+/* Keep the enlarged shelf UI readable in dark theme (cream-50 flips to dark). */
+[data-theme="dark"] .shelf-list__item:not(.is-active),
+[data-theme="dark"] .shelf-card,
+[data-theme="dark"] .shelf-card__desc,
+[data-theme="dark"] .shelf-card__meta {
+  color: var(--ink-900);
+}
+
+/* ---------- Project list modal (per shelf category) ---------- */
+.cz-projlist {
+  width: min(560px, 92vw);
+  max-height: 82vh;
+  overflow-y: auto;
+  padding: 20px;
+}
+.cz-projlist__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+.cz-projlist__item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  width: 100%;
+  background: var(--cream-100);
+  color: var(--ink-900);
+  border: 2px solid var(--ink-900);
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  transition: transform 0.12s var(--ease-signature), background 0.12s;
+}
+.cz-projlist__item:hover {
+  background: var(--amber-500);
+  transform: translateX(3px);
+}
+.cz-projlist__item strong {
+  font-family: var(--font-display);
+  font-size: 15px;
+}
+.cz-projlist__item span {
+  font-size: 11px;
+  color: var(--ink-700);
+}
+
+/* ---------- Scene 3 — Experience timeline ---------- */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: rgba(43, 24, 16, 0.22);
+}
+.timeline__item {
+  position: relative;
+  padding: 0 0 16px 24px;
+  opacity: 0.3;
+  transition: opacity 0.3s;
+}
+.timeline__item.is-revealed {
+  opacity: 1;
+}
+.timeline__dot {
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--cream-50);
+  border: 2px solid var(--ink-900);
+}
+.timeline__item.is-active .timeline__dot {
+  background: var(--orange-500);
+}
+.timeline__meta {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.timeline__date {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-700);
+}
+.timeline__item h3 {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 16px;
+}
+.timeline__cap {
+  margin: 0 0 2px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.timeline__story {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--ink-700);
+  line-height: 1.5;
+}
+.timeline__item.is-active h3 {
+  color: var(--orange-600);
+}
+/* ---------- Experience panel — larger, clearer timeline (scoped) ---------- */
+.scene-panel--experience .scene-card {
+  scroll-behavior: smooth;
+}
+@media (min-width: 1024px) {
+  .scene-panel--experience .scene-card {
+    width: min(440px, 38vw);
+    padding: 22px 24px;
+  }
+}
+.scene-panel--experience .scene-card__head {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.scene-panel--experience .timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.scene-panel--experience .timeline__item {
+  padding: 0 0 0 24px;
+  opacity: 0.75;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: opacity 0.3s, background 0.2s, box-shadow 0.2s;
+}
+.scene-panel--experience .timeline__item.is-revealed {
+  opacity: 1;
+}
+.scene-panel--experience .timeline__item:hover {
+  background: rgba(43, 24, 16, 0.06);
+}
+.scene-panel--experience .timeline__item.is-active {
+  background: var(--cream-100);
+  box-shadow: 0 0 0 2px #1E1510;
+}
+.scene-panel--experience .timeline__meta {
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.scene-panel--experience .timeline__meta .cz-chip {
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 4px 10px;
+}
+.scene-panel--experience .timeline__date {
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 4px 10px;
+  color: #1E1510;
+}
+.scene-panel--experience .timeline__item h3 {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #1E1510;
+  margin-bottom: 6px;
+}
+.scene-panel--experience .timeline__item.is-active h3 {
+  color: #1E1510;
+}
+.scene-panel--experience .timeline__cap {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.55;
+  color: #1E1510;
+  margin-bottom: 4px;
+}
+.scene-panel--experience .timeline__story {
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #1E1510;
+}
+
+/* Dark theme readability (cream-100 flips to dark). */
+[data-theme="dark"] .scene-panel--experience .timeline__date,
+[data-theme="dark"] .scene-panel--experience .timeline__item h3,
+[data-theme="dark"] .scene-panel--experience .timeline__item.is-active h3,
+[data-theme="dark"] .scene-panel--experience .timeline__cap,
+[data-theme="dark"] .scene-panel--experience .timeline__story {
+  color: var(--ink-900);
+}
+[data-theme="dark"] .scene-panel--experience .timeline__item.is-active {
+  box-shadow: 0 0 0 2px var(--ink-900);
+}
+
+/* ---------- Scene 4 — Certificates ---------- */
+.cert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cert-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  border: 2px solid var(--ink-900);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: var(--cream-100);
+  opacity: 0.35;
+  transform: translateX(10px);
+  transition: opacity 0.3s, transform 0.3s;
+}
+.cert-item.is-revealed {
+  opacity: 1;
+  transform: none;
+}
+.cert-item.is-active {
+  background: var(--cream-50);
+  box-shadow: var(--shadow-pop);
+}
+.cert-item__badge {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: var(--orange-500);
+  color: var(--cream-50);
+  border: 2px solid var(--ink-900);
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 12px;
+}
+.cert-item__body {
+  flex: 1;
+}
+.cert-item__body h3 {
+  margin: 0 0 2px;
+  font-family: var(--font-display);
+  font-size: 15px;
+}
+.cert-item__meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-700);
+  margin-bottom: 4px;
+}
+.cert-item__verify {
+  align-self: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--orange-600);
+  white-space: nowrap;
+  text-decoration: none;
+}
+.cert-item__verify.is-disabled {
+  color: var(--ink-500);
+}
+
+/* ---------- Scene 5 — Contact CTA ---------- */
+.scene-panel--contact {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 28px;
+}
+.contact-cta {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: var(--cream-50);
+  border: 3px solid var(--ink-900);
+  border-radius: 16px;
+  box-shadow: var(--shadow-pop-lg);
+  padding: 16px 22px;
+  pointer-events: auto;
+  color: var(--ink-900);
+}
+.contact-cta__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--ink-700);
+}
+.contact-cta h2 {
+  margin: 2px 0;
+  font-family: var(--font-display);
+  font-size: 26px;
+}
+.contact-cta__mail {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--orange-600);
+  text-decoration: none;
+}
+.contact-cta__actions {
+  display: flex;
+  gap: 10px;
+}
+.btn--ghost {
+  background: var(--cream-50);
+  color: var(--ink-900);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-pop);
+  padding: 14px 18px;
+  transition: transform 0.14s var(--ease-signature), box-shadow 0.14s var(--ease-signature);
+}
+.btn--ghost:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-pop-lg);
+}
+
+@media (max-width: 1023px) {
+  .shelf-list {
+    display: none;
+  }
+  .shelf-cards {
+    width: min(340px, 60vw);
+  }
+  .scene-card {
+    width: min(420px, 72vw);
+  }
+}
+

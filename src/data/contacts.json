@@ -1,0 +1,45 @@
+{
+  "email": "adhistyawildan1100@gmail.com",
+  "items": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@adhisty44",
+      "url": "https://github.com/Adhisty44",
+      "glyph": "GH",
+      "color": "ink"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/adhistya-wildan",
+      "url": "https://www.linkedin.com/in/adhistya-wildan-51036b319/",
+      "glyph": "in",
+      "color": "denim"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@_adhistya",
+      "url": "https://www.instagram.com/_adhistya/",
+      "glyph": "IG",
+      "color": "terracotta"
+    },
+    {
+      "id": "tiktok",
+      "label": "tiktok",
+      "handle": "@adhistya.wd",
+      "url": "https://www.tiktok.com/@adhistya.wd",
+      "glyph": "t",
+      "color": "sage"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "handle": "coming soon",
+      "url": "https://youtube.com/",
+      "glyph": "▶",
+      "color": "brick"
+    }
+  ]
+}

@@ -1,0 +1,2397 @@
+[
+  {
+    "id": "ml-1",
+    "title": "monitoring-and-prediction-system-fault-for-NASA-CMAPSS-Jet-Engine",
+    "year": 2026,
+    "domain": "ml",
+    "summary": "sistem condition monitoring dan predictive maintenance untuk mesin turbofan yang dibangun dengan prinsip pemrograman berorientasi objek.",
+    "method": "Sistem membaca data sensor mesin per siklus, memprediksi kondisi kesehatan mesin (normal, waspada, kritis) memakai model Support Vector Machine, dan memperkirakan sisa umur pakai (RUL).",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "-"
+      },
+      {
+        "label": "F1 Score",
+        "value": "-"
+      },
+      {
+        "label": "Latency",
+        "value": "-"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [ 
+      "SVM",
+      "OOP",
+      "LinearRegression",
+      "RidgeRegression"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/monitoring-and-prediction-system-fault-for-NASA-CMAPSS-Jet-Engine"
+  },
+  {
+    "id": "ml-2",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "ml",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "coming soon"
+      },
+      {
+        "label": "F1 Score",
+        "value": "coming soon"
+      },
+      {
+        "label": "Latency",
+        "value": "coming soon"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Tabular",
+      "XGBoost"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/gradient-boost-lab-v1"
+  },
+  {
+    "id": "ml-3",
+    "title": "Ccoming soon",
+    "year": 2023,
+    "domain": "ml",
+    "summary": "coming soon",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "coming soon"
+      },
+      {
+        "label": "F1 Score",
+        "value": "coming soon"
+      },
+      {
+        "label": "Latency",
+        "value": "coming soon"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Tabular",
+      "Optuna"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/credit-risk-scorer-v1"
+  },
+  {
+    "id": "ml-4",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "ml",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "89.8%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "54 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "SHAP",
+      "XGBoost"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/demand-forecaster-v1"
+  },
+  {
+    "id": "ml-5",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "ml",
+    "summary": "coming soon",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "coming soon"
+      },
+      {
+        "label": "F1 Score",
+        "value": "coming soon"
+      },
+      {
+        "label": "Latency",
+        "value": "v"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "SHAP",
+      "Tabular"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/anomaly-guard-v1"
+  },
+  {
+    "id": "ml-6",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "ml",
+    "summary": "coming soon",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "coming soon"
+      },
+      {
+        "label": "F1 Score",
+        "value": "coming soon"
+      },
+      {
+        "label": "Latency",
+        "value": "coming soon"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Scikit-learn",
+      "XGBoost"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/feature-store-lite-v1"
+  },
+  {
+    "id": "ml-7",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "ml",
+    "summary": "coming soon",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "86.8%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.82"
+      },
+      {
+        "label": "Latency",
+        "value": "44 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Optuna",
+      "Tabular"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/churn-predictor-v2"
+  },
+  {
+    "id": "ml-8",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "ml",
+    "summary": "coming soon",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.4%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.93"
+      },
+      {
+        "label": "Latency",
+        "value": "41 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Optuna",
+      "Tabular"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/gradient-boost-lab-v2"
+  },
+  {
+    "id": "ml-9",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "ml",
+    "summary": "coming soon",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "90.9%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.90"
+      },
+      {
+        "label": "Latency",
+        "value": "35 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Optuna",
+      "SHAP"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/credit-risk-scorer-v2"
+  },
+  {
+    "id": "ml-10",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "ml",
+    "summary": "coming soon.",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.83"
+      },
+      {
+        "label": "Latency",
+        "value": "32 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "SHAP",
+      "Scikit-learn"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/demand-forecaster-v2"
+  },
+  {
+    "id": "ml-11",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "ml",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "89.0%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.88"
+      },
+      {
+        "label": "Latency",
+        "value": "20 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Tabular",
+      "XGBoost"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/anomaly-guard-v2"
+  },
+  {
+    "id": "ml-12",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "ml",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "95.2%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.84"
+      },
+      {
+        "label": "Latency",
+        "value": "56 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Tabular",
+      "XGBoost"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/feature-store-lite-v2"
+  },
+  {
+    "id": "cv-1",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "cv",
+    "summary": "coming soon.",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.6%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.84"
+      },
+      {
+        "label": "Latency",
+        "value": "24 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "ONNX",
+      "PyTorch"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/defect-inspector-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/defect-inspector-v1"
+  },
+  {
+    "id": "cv-2",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "cv",
+    "summary": "coming soon.",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "91.7%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "18 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "YOLO",
+      "OpenCV"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/pose-tracker-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/pose-tracker-v1"
+  },
+  {
+    "id": "cv-3",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "cv",
+    "summary": "coming soon",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "94.4%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.84"
+      },
+      {
+        "label": "Latency",
+        "value": "53 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "YOLO",
+      "PyTorch"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/doc-scanner-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/doc-scanner-v1"
+  },
+  {
+    "id": "cv-4",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "cv",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "95.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.95"
+      },
+      {
+        "label": "Latency",
+        "value": "49 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "YOLO",
+      "PyTorch"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/traffic-counter-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/traffic-counter-v1"
+  },
+  {
+    "id": "cv-5",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "cv",
+    "summary": "coming soon",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "94.0%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.91"
+      },
+      {
+        "label": "Latency",
+        "value": "47 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "ONNX",
+      "Segmentation"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/leaf-classifier-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/leaf-classifier-v1"
+  },
+  {
+    "id": "cv-6",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "cv",
+    "summary": "coming soon",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "92.0%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.95"
+      },
+      {
+        "label": "Latency",
+        "value": "32 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "YOLO",
+      "ONNX"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/depth-estimator-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/depth-estimator-v1"
+  },
+  {
+    "id": "cv-7",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "cv",
+    "summary": "coming soon",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "87.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.93"
+      },
+      {
+        "label": "Latency",
+        "value": "31 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Segmentation",
+      "YOLO"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/defect-inspector-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/defect-inspector-v2"
+  },
+  {
+    "id": "cv-8",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "cv",
+    "summary": "coming soon",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "92.2%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.82"
+      },
+      {
+        "label": "Latency",
+        "value": "17 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "ONNX",
+      "Segmentation"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/pose-tracker-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/pose-tracker-v2"
+  },
+  {
+    "id": "cv-9",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "cv",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "90.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.96"
+      },
+      {
+        "label": "Latency",
+        "value": "22 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "OpenCV",
+      "YOLO"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/doc-scanner-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/doc-scanner-v2"
+  },
+  {
+    "id": "cv-10",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "cv",
+    "summary": "coming soon",
+    "method": "vcoming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "91.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.89"
+      },
+      {
+        "label": "Latency",
+        "value": "49 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "PyTorch",
+      "ONNX"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/traffic-counter-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/traffic-counter-v2"
+  },
+  {
+    "id": "cv-11",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "cv",
+    "summary": "coming soon.",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "89.6%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.90"
+      },
+      {
+        "label": "Latency",
+        "value": "55 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "YOLO",
+      "OpenCV"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/leaf-classifier-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/leaf-classifier-v2"
+  },
+  {
+    "id": "cv-12",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "cv",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.8%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.90"
+      },
+      {
+        "label": "Latency",
+        "value": "45 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "YOLO",
+      "OpenCV"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/depth-estimator-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/depth-estimator-v2"
+  },
+  {
+    "id": "nlp-1",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "87.9%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.94"
+      },
+      {
+        "label": "Latency",
+        "value": "54 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Tokenizers",
+      "FastAPI"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/indoqa-assistant-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/indoqa-assistant-v1"
+  },
+  {
+    "id": "nlp-2",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "89.9%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.91"
+      },
+      {
+        "label": "Latency",
+        "value": "21 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "FastAPI",
+      "RAG"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/sentiment-radar-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/sentiment-radar-v1"
+  },
+  {
+    "id": "nlp-3",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "86.8%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.91"
+      },
+      {
+        "label": "Latency",
+        "value": "37 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Embeddings",
+      "FastAPI"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/contract-summarizer-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/contract-summarizer-v1"
+  },
+  {
+    "id": "nlp-4",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.9%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "43 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "FastAPI",
+      "RAG"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/topic-miner-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/topic-miner-v1"
+  },
+  {
+    "id": "nlp-5",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "93.2%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.89"
+      },
+      {
+        "label": "Latency",
+        "value": "12 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Tokenizers",
+      "Transformers"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/ner-pipeline-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/ner-pipeline-v1"
+  },
+  {
+    "id": "nlp-6",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "87.7%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "43 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Transformers",
+      "Embeddings"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/rag-workspace-v1",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/rag-workspace-v1"
+  },
+  {
+    "id": "nlp-7",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "91.9%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.94"
+      },
+      {
+        "label": "Latency",
+        "value": "21 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Tokenizers",
+      "RAG"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/indoqa-assistant-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/indoqa-assistant-v2"
+  },
+  {
+    "id": "nlp-8",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "93.4%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "27 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Embeddings",
+      "RAG"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/sentiment-radar-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/sentiment-radar-v2"
+  },
+  {
+    "id": "nlp-9",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.1%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.84"
+      },
+      {
+        "label": "Latency",
+        "value": "46 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "FastAPI",
+      "Tokenizers"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/contract-summarizer-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/contract-summarizer-v2"
+  },
+  {
+    "id": "nlp-10",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "93.3%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.83"
+      },
+      {
+        "label": "Latency",
+        "value": "42 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "FastAPI",
+      "RAG"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/topic-miner-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/topic-miner-v2"
+  },
+  {
+    "id": "nlp-11",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "nlp",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "89.3%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.84"
+      },
+      {
+        "label": "Latency",
+        "value": "32 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "RAG",
+      "Transformers"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/ner-pipeline-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/ner-pipeline-v2"
+  },
+  {
+    "id": "nlp-12",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "nlp",
+    "summary": "coming soon",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "89.8%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.89"
+      },
+      {
+        "label": "Latency",
+        "value": "48 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Tokenizers",
+      "RAG"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/rag-workspace-v2",
+    "demoUrl": "https://huggingface.co/spaces/Adhisty44/rag-workspace-v2"
+  },
+  {
+    "id": "data-1",
+    "title": "Complexity and Running Time Analysis of Rabin-Karp Algorithms for Hate Speech Detection",
+    "year": 2026,
+    "domain": "data",
+    "summary": "Analisis kompleksitas dan running time algoritma Rabin-Karp dan Naïve String Matching untuk mendeteksi kata hate speech / abusive pada teks berbahasa Indonesia.",
+    "method": "menggunakan pendekatan lexicon-based filtering.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "-"
+      },
+      {
+        "label": "F1 Score",
+        "value": "-"
+      },
+      {
+        "label": "Latency",
+        "value": "-"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "TextFiltering",
+      "RabinKarp"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/Complexity-and-Running-Time-Analysis-of-Rabin-Karp-Algorithms-for-Hate-Speech-Detection"
+  },
+  {
+    "id": "data-2",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "87.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.92"
+      },
+      {
+        "label": "Latency",
+        "value": "13 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Forecasting",
+      "Pandas"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/energy-telemetry-v1"
+  },
+  {
+    "id": "data-3",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "87.8%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.95"
+      },
+      {
+        "label": "Latency",
+        "value": "41 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Forecasting",
+      "Pandas"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/retail-funnel-v1"
+  },
+  {
+    "id": "data-4",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "90.7%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.95"
+      },
+      {
+        "label": "Latency",
+        "value": "14 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "DuckDB",
+      "Visualization"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/a-b-test-engine-v1"
+  },
+  {
+    "id": "data-5",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "95.6%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.82"
+      },
+      {
+        "label": "Latency",
+        "value": "28 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Visualization",
+      "SQL"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/geo-heatmap-v1"
+  },
+  {
+    "id": "data-6",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.8%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.92"
+      },
+      {
+        "label": "Latency",
+        "value": "41 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Forecasting",
+      "SQL"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/metric-warehouse-v1"
+  },
+  {
+    "id": "data-7",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "86.7%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.93"
+      },
+      {
+        "label": "Latency",
+        "value": "55 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Pandas",
+      "SQL"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/cohort-explorer-v2"
+  },
+  {
+    "id": "data-8",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.4%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.91"
+      },
+      {
+        "label": "Latency",
+        "value": "28 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Forecasting",
+      "Visualization"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/energy-telemetry-v2"
+  },
+  {
+    "id": "data-9",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "93.6%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.89"
+      },
+      {
+        "label": "Latency",
+        "value": "17 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "DuckDB",
+      "Pandas"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/retail-funnel-v2"
+  },
+  {
+    "id": "data-10",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "95.4%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.86"
+      },
+      {
+        "label": "Latency",
+        "value": "55 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Pandas",
+      "SQL"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/a-b-test-engine-v2"
+  },
+  {
+    "id": "data-11",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "87.9%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.89"
+      },
+      {
+        "label": "Latency",
+        "value": "19 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "DuckDB",
+      "Pandas"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/geo-heatmap-v2"
+  },
+  {
+    "id": "data-12",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "data",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "93.3%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.84"
+      },
+      {
+        "label": "Latency",
+        "value": "15 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Visualization",
+      "Pandas"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/metric-warehouse-v2"
+  },
+  {
+    "id": "sys-1",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.4%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.88"
+      },
+      {
+        "label": "Latency",
+        "value": "48 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Rust",
+      "Security"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/log-sentinel-v1"
+  },
+  {
+    "id": "sys-2",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "sys",
+    "summary": "coming soon",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.95"
+      },
+      {
+        "label": "Latency",
+        "value": "22 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Rust",
+      "Docker"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/packet-watcher-v1"
+  },
+  {
+    "id": "sys-3",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "86.3%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "52 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Rust",
+      "Docker"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/container-hardener-v1"
+  },
+  {
+    "id": "sys-4",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "sys",
+    "summary": "coming soon",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "89.7%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "14 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Docker",
+      "Security"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/zerotrust-proxy-v1"
+  },
+  {
+    "id": "sys-5",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.4%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.96"
+      },
+      {
+        "label": "Latency",
+        "value": "44 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Linux",
+      "eBPF"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/daemon-monitor-v1"
+  },
+  {
+    "id": "sys-6",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.4%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.88"
+      },
+      {
+        "label": "Latency",
+        "value": "47 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Docker",
+      "Security"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/vault-cli-v1"
+  },
+  {
+    "id": "sys-7",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "91.2%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "38 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Rust",
+      "Linux"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/log-sentinel-v2"
+  },
+  {
+    "id": "sys-8",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.2%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.96"
+      },
+      {
+        "label": "Latency",
+        "value": "14 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Linux",
+      "Rust"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/packet-watcher-v2"
+  },
+  {
+    "id": "sys-9",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "91.1%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.88"
+      },
+      {
+        "label": "Latency",
+        "value": "40 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Docker",
+      "eBPF"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/container-hardener-v2"
+  },
+  {
+    "id": "sys-10",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.9%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.86"
+      },
+      {
+        "label": "Latency",
+        "value": "35 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Security",
+      "Docker"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/zerotrust-proxy-v2"
+  },
+  {
+    "id": "sys-11",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "sys",
+    "summary": "coming soon",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "92.6%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "49 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Security",
+      "Linux"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/daemon-monitor-v2"
+  },
+  {
+    "id": "sys-12",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "95.1%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.86"
+      },
+      {
+        "label": "Latency",
+        "value": "30 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Linux",
+      "Rust"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/vault-cli-v2"
+  },
+  {
+    "id": "sys-13",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "87.4%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.92"
+      },
+      {
+        "label": "Latency",
+        "value": "51 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Linux",
+      "Security"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/log-sentinel-v3"
+  },
+  {
+    "id": "sys-14",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "sys",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.0%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.87"
+      },
+      {
+        "label": "Latency",
+        "value": "40 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Linux",
+      "Security"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/packet-watcher-v3"
+  },
+  {
+    "id": "sys-15",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "sys",
+    "summary": "coming soon",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "87.9%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.83"
+      },
+      {
+        "label": "Latency",
+        "value": "52 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Docker",
+      "Security"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/container-hardener-v3"
+  },
+  {
+    "id": "web-1",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "91.1%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.88"
+      },
+      {
+        "label": "Latency",
+        "value": "19 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "GSAP",
+      "WebGL"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/isometric-room-v1",
+    "demoUrl": "https://adhisty44.github.io/isometric-room-v1"
+  },
+  {
+    "id": "web-2",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.2%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.94"
+      },
+      {
+        "label": "Latency",
+        "value": "36 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "JavaScript",
+      "Vite"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/canvas-studio-v1",
+    "demoUrl": "https://adhisty44.github.io/canvas-studio-v1"
+  },
+  {
+    "id": "web-3",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "91.9%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.94"
+      },
+      {
+        "label": "Latency",
+        "value": "21 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Three.js",
+      "GSAP"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/markdown-garden-v1",
+    "demoUrl": "https://adhisty44.github.io/markdown-garden-v1"
+  },
+  {
+    "id": "web-4",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "89.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.88"
+      },
+      {
+        "label": "Latency",
+        "value": "30 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "WebGL",
+      "Vite"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/audio-lo-fi-pad-v1",
+    "demoUrl": "https://adhisty44.github.io/audio-lo-fi-pad-v1"
+  },
+  {
+    "id": "web-5",
+    "title": "coming soon",
+    "year": 2022,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "90.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.84"
+      },
+      {
+        "label": "Latency",
+        "value": "47 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "WebGL",
+      "Vite"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/task-sprint-board-v1",
+    "demoUrl": "https://adhisty44.github.io/task-sprint-board-v1"
+  },
+  {
+    "id": "web-6",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "92.6%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.84"
+      },
+      {
+        "label": "Latency",
+        "value": "16 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "JavaScript",
+      "Three.js"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/shader-sandbox-v1",
+    "demoUrl": "https://adhisty44.github.io/shader-sandbox-v1"
+  },
+  {
+    "id": "web-7",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.2%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.84"
+      },
+      {
+        "label": "Latency",
+        "value": "14 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "JavaScript",
+      "Three.js"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/isometric-room-v2",
+    "demoUrl": "https://adhisty44.github.io/isometric-room-v2"
+  },
+  {
+    "id": "web-8",
+    "title": "coming soon",
+    "year": 2021,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "92.2%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.88"
+      },
+      {
+        "label": "Latency",
+        "value": "14 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Three.js",
+      "Vite"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/canvas-studio-v2",
+    "demoUrl": "https://adhisty44.github.io/canvas-studio-v2"
+  },
+  {
+    "id": "web-9",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "93.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.95"
+      },
+      {
+        "label": "Latency",
+        "value": "52 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "GSAP",
+      "JavaScript"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/markdown-garden-v2",
+    "demoUrl": "https://adhisty44.github.io/markdown-garden-v2"
+  },
+  {
+    "id": "web-10",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "89.7%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.85"
+      },
+      {
+        "label": "Latency",
+        "value": "54 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "JavaScript",
+      "GSAP"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/audio-lo-fi-pad-v2",
+    "demoUrl": "https://adhisty44.github.io/audio-lo-fi-pad-v2"
+  },
+  {
+    "id": "web-11",
+    "title": "coming soon",
+    "year": 2024,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.2%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.95"
+      },
+      {
+        "label": "Latency",
+        "value": "38 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Vite",
+      "Three.js"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/task-sprint-board-v2",
+    "demoUrl": "https://adhisty44.github.io/task-sprint-board-v2"
+  },
+  {
+    "id": "web-12",
+    "title": "coming soon",
+    "year": 2025,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon.",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "96.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.93"
+      },
+      {
+        "label": "Latency",
+        "value": "46 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "JavaScript",
+      "WebGL"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/shader-sandbox-v2",
+    "demoUrl": "https://adhisty44.github.io/shader-sandbox-v2"
+  },
+  {
+    "id": "web-13",
+    "title": "coming soon",
+    "year": 2023,
+    "domain": "web",
+    "summary": "coming soon.",
+    "method": "coming soon",
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "88.5%"
+      },
+      {
+        "label": "F1 Score",
+        "value": "0.92"
+      },
+      {
+        "label": "Latency",
+        "value": "48 ms"
+      }
+    ],
+    "links": {
+      "repo": "#",
+      "demo": "#"
+    },
+    "tags": [
+      "Vite",
+      "GSAP"
+    ],
+    "repoUrl": "https://github.com/Adhisty44/isometric-room-v3",
+    "demoUrl": "https://adhisty44.github.io/isometric-room-v3"
+  }
+]
